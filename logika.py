@@ -1,2 +1,1 @@
 impor tkinter
-.iu,mu
